@@ -1,0 +1,156 @@
+/*
+    Updated CSS for BHT Club Landing Page
+    by Gemini
+*/
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    /* Updated gradient with more vibrant colors */
+    background: linear-gradient(135deg, #2b0051, #0a012a, #820000, #ff5722);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 100%;
+    max-width: 850px; /* Lebar container sedikit lebih besar */
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7); /* Background lebih gelap */
+    padding: 40px; /* Padding lebih besar */
+    border-radius: 20px; /* Sudut lebih melengkung */
+    box-shadow: 0 10px 30px rgba(255, 69, 0, 0.5); /* Bayangan lebih halus */
+    backdrop-filter: blur(8px); /* Efek blur untuk background transparan */
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.welcome-icon {
+    width: 90%;
+    max-width: 500px; /* Ukuran gambar header lebih besar */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.9));
+}
+
+.button-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 18px 35px; /* Ukuran tombol lebih besar */
+    border-radius: 40px; /* Sudut lebih melengkung */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em; /* Ukuran font lebih besar */
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    background: linear-gradient(45deg, #ffd700, #ffaa00);
+    color: #2b0051;
+    border: none; /* Menghapus border */
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    transform: translateY(-7px) scale(1.08); /* Efek hover lebih dramatis */
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.6);
+    background: linear-gradient(45deg, #ffaa00, #ffd700);
+}
+
+.text-info {
+    margin-bottom: 40px;
+    font-size: 1.3em; /* Ukuran font lebih besar */
+    line-height: 1.7;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 25px; /* Padding lebih besar */
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.text-info p {
+    margin: 10px 0;
+}
+
+.image-section {
+    margin-bottom: 40px;
+}
+
+.register-image {
+    width: 90%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255, 69, 0, 0.6);
+    transition: transform 0.4s ease;
+}
+
+.register-image:hover {
+    transform: scale(1.05);
+}
+
+.rewards-section {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.7);
+    margin-top: 40px;
+}
+
+.rewards-image {
+    width: 90%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    transition: transform 0.4s ease;
+}
+
+.rewards-image:hover {
+    transform: scale(1.03);
+}
+
+.rewards-text {
+    font-size: 1.2em; /* Ukuran font lebih besar */
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    .btn {
+        padding: 15px 30px;
+        font-size: 1.1em;
+    }
+    .text-info {
+        font-size: 1em;
+    }
+    .rewards-text {
+        font-size: 1em;
+    }
+}
